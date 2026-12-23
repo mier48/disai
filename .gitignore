@@ -1,0 +1,28 @@
+# Audit output: reports, page copies and directions written by the skill
+/disai/
+/runs/
+
+# Dependencies and packages
+node_modules/
+*.tgz
+
+# Logs, caches and test coverage
+*.log
+.eslintcache
+coverage/
+
+# Environment files, which may hold secrets
+.env
+.env.*
+!.env.example
+
+# Local agent state. The plugin itself lives in .claude-plugin/ and skills/
+.claude/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db

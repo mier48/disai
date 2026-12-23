@@ -1,0 +1,4 @@
+interface:
+  display_name: "disai"
+  short_description: "Audits and fixes the SEO and copy of a website"
+  default_prompt: "Use $disai on this page so people find it on Google and it stops sounding like a template."

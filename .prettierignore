@@ -1,0 +1,8 @@
+LICENSE
+package-lock.json
+*.md
+*.html
+node_modules/
+runs/
+disai/
+!skills/disai/

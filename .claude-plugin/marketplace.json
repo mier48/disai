@@ -1,0 +1,8 @@
+{
+  "name": "mier48",
+  "description": "disai, a skill that audits and fixes the SEO and copy of a website",
+  "owner": { "name": "Alberto Mier" },
+  "plugins": [
+    { "name": "disai", "source": "./", "description": "Audits and fixes the SEO and copy of a website" }
+  ]
+}

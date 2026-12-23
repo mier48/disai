@@ -1,0 +1,8 @@
+{
+  "name": "disai",
+  "description": "Audits and fixes the SEO and copy of a website, so people find it on Google and it says something only that business could say",
+  "author": { "name": "Alberto Mier", "url": "https://github.com/mier48" },
+  "homepage": "https://github.com/mier48/disai",
+  "repository": "https://github.com/mier48/disai",
+  "license": "CC-BY-4.0"
+}
